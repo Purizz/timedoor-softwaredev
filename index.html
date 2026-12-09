@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Button Clicked</title>
+</head>
+<body>
+
+  <button onclick="intro()">Click to know me</button>
+  <button onclick="funFact()">Click for fun fact</button>
+
+  <p id="output"></p>
+
+  <script>
+    function intro() {
+      document.getElementById("output").innerText =
+        "Hi, I'm Steve. I'm a student who loves learning to code!";
+    }
+
+    function funFact() {
+      document.getElementById("output").innerText =
+        "Fun fact: JavaScript was created in just 10 days in 1995.";
+    }
+  </script>
+
+</body>
+</html>
